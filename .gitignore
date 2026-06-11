@@ -1,0 +1,61 @@
+# Python environments
+.venv/
+carracing/.venv/
+
+# datasets
+carracing/record/
+*.npz
+
+# cache
+__pycache__/
+*.pyc
+
+# logs/checkpoints/models generated
+*.ckpt
+*.data-*
+*.index
+*.meta
+*.pkl
+
+carracing_torch/checkpoints/
+carracing_torch/outputs/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# CarRacing generated data
+carracing/data/
+carracing/record/
+carracing/record_val/
+carracing/latent*/
+carracing/__pycache__/
+carracing/rnn/__pycache__/
+carracing/vae/__pycache__/
+carracing_torch/checkpoints/
+carracing_torch/outputs/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local editor settings
+.vscode/
+
+# Generated model checkpoints
+carracing_torch/checkpoints/
+
+# Generated outputs
+carracing_torch/outputs/
+carracing_torch/notebooks/outputs/
+
+# CarRacing generated data
+carracing/data/
+
+# Experiment artifacts
+checkpoints/
+outputs/
+notebooks/outputs/
+**/checkpoints/
+**/outputs/
+**/notebooks/outputs/
